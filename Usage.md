@@ -6,4 +6,6 @@
 
 * [[Starting the server]]
 
+---
+
 [[<< Installation|Installation]] | [[^ Back to Home ^|Home]] | [[About >>|About]]
