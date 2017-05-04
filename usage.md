@@ -7,3 +7,5 @@
 * [[Return values|usage.return]]
 
 * [[Start server|usage.start]]
+
+[[<< Installation|setup]] | [[^ Back to Home ^|Home]] | [[About >>|about]]
