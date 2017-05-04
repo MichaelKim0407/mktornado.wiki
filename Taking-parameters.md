@@ -33,4 +33,6 @@ def delete(id, clear_files=False):
 
 Take a list of argument by specifying parameter type as `list`. Elements contained will be of type `str`. No default value should be given. (See [`RequestHandler.get_arguments`](http://www.tornadoweb.org/en/stable/web.html#tornado.web.RequestHandler.get_arguments))
 
+---
+
 [[<< Biding url|Binding url]] | [[^ Usage ^|Usage]] | [[Returning values >>|Returning values]]
