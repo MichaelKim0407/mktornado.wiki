@@ -27,4 +27,4 @@
         return mktornado.json(data)
     ```
 
-[[<< Taking parameters|Taking parameters]] | [[^ Usage ^|Usage]] | [[Starting server >>|Starting server]]
+[[<< Taking parameters|Taking parameters]] | [[^ Usage ^|Usage]] | [[Starting the server >>|Starting the server]]
