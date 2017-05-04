@@ -10,6 +10,6 @@
 
   * [[Returning values]]
 
-  * [[Starting server]]
+  * [[Starting the server]]
 
 * [[About]]
