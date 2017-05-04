@@ -6,4 +6,6 @@ mktornado.start(port, **kwargs)
 
 `kwargs` are the arguments to be passed into the server application. See [Application settings](http://www.tornadoweb.org/en/stable/web.html#tornado.web.Application.settings).
 
+---
+
 [[<< Returning values|Returning values]] | [[^ Usage ^|Usage]]
