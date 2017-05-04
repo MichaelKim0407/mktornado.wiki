@@ -1,15 +1,15 @@
 * [[Home]]
 
-* [[Installation|setup]]
+* [[Installation]]
 
-* [[Usage|usage]]
+* [[Usage]]
 
-  * [[Url binding|usage.url]]
+  * [[Url binding]]
 
-  * [[Taking parameters|usage.params]]
+  * [[Taking parameters]]
 
-  * [[Returning values|usage.return]]
+  * [[Returning values]]
 
-  * [[Starting server|usage.start]]
+  * [[Starting server]]
 
-* [[About|about]]
+* [[About]]
