@@ -14,4 +14,6 @@ def test():
     return "Test GET"
 ```
 
+---
+
 [[^ Usage ^|Usage]] | [[Taking parameters >>|Taking parameters]]
