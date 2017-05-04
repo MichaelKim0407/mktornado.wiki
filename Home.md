@@ -1,7 +1,7 @@
 Welcome to the mktornado wiki!
 
-* [[Installation|setup]]
+* [[Installation]]
 
-* [[Usage|usage]]
+* [[Usage]]
 
-* [[About|about]]
+* [[About]]
