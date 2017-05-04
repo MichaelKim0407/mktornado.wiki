@@ -4,7 +4,7 @@
 
 * [[Usage]]
 
-  * [[Url binding]]
+  * [[Binding url]]
 
   * [[Taking parameters]]
 
