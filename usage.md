@@ -4,8 +4,8 @@
 
 * [[Taking parameters|usage.params]]
 
-* [[Return values|usage.return]]
+* [[Returning values|usage.return]]
 
-* [[Start server|usage.start]]
+* [[Starting server|usage.start]]
 
 [[<< Installation|setup]] | [[^ Back to Home ^|Home]] | [[About >>|about]]
