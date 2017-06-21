@@ -6,7 +6,7 @@ def hi(name):
     return "Hi, {}!".format(name)
 ```
 
-Specify argument types using `pydoc`:
+Specify argument types using `docstring`:
 
 ```
 @mktornado.bind_url("/login")
@@ -17,6 +17,8 @@ def login(id):
     logging.debug(type(id))
     return "Logged in as user {}".format(id)
 ```
+
+As of 0.1.3, you can specify a type `@body` to take the response body.
 
 Making a parameter optional by specifying the argument's default value:
 
